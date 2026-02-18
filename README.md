@@ -2,10 +2,6 @@
 
 ###
 
-<h4 align="center">Recent graduate in Information Systems from the Faculty of Computers and Artificial Intelligence, Cairo University (Class of 2025)</h4>
-
-###
-
 <h4 align="center">Software Engineer | Backend Developer | Node.js | Python</h4>
 
 ###
@@ -99,6 +95,7 @@
     />
 
 </div>
+
 
 
 
