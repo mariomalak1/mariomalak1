@@ -1,102 +1,104 @@
-<h3 align="center">Hi There, I'm Mario Malak Alabd</h3>
+<h1 align="center">Hi 👋, I'm Mario Malak Alabd</h1>
 
-###
+<p align="center">
+  <b>Backend Engineer</b> • Node.js • TypeScript • NestJS
+</p>
 
-<h4 align="center">Software Engineer | Backend Developer | Node.js | Python</h4>
+<p align="center">
+  Building scalable backend systems, APIs, integrations, and event-driven workflows.
+</p>
 
-###
-
-<h4 align="left">Connect with me:</h4>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/mario-alabd-1a6467221/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+<p align="center">
+  <a href="https://www.linkedin.com/in/mario-alabd-1a6467221/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:marioalabd611@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  <a href="mailto:marioalabd611@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</div>
+</p>
 
-###
+---
 
-<h4 align="left">Languages and Tools:</h4>
+## 👨‍💻 About Me
 
-###
+I'm a Backend Engineer focused on building reliable and scalable backend systems with **Node.js, TypeScript, Express, and NestJS**.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45" alt="nodejs logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="45" alt="typescript logo"  width="45"/>
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="javascript logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="python logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="java logo"  width="45"/>
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" alt="cplusplus logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="45" alt="express logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="45" alt="nestjs logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="45" alt="django logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="45" alt="flask logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="45" alt="mongodb logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="mysql logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="45" alt="sqlite logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="45" alt="microsoftsqlserver logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="45" alt="sqlalchemy logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" height="45" alt="socketio logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="45" alt="vscode logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="45" alt="pycharm logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clion/clion-original.svg" height="45" alt="clion logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="45" alt="npm logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="git logo" width="45" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="github logo" width="45" />
-</div>
+I have experience working on **multi-tenant platforms, REST APIs, authentication & authorization, real-time systems, background jobs, payment integrations, and third-party APIs**.
 
-###
+Currently working on a **multi-tenant clinic management platform**, building backend features around CRM, automation, communications, payments, and integrations.
 
-<br clear="both">
+I'm interested in **distributed systems, scalable architectures, and FinTech**.
 
-<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap;">
+---
 
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=mariomalak1&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=4&theme=dracula&hide_border=false" 
-    alt="Most Used Languages" 
-    style="width: 48%;" 
-  />
+## 🛠️ Tech Stack
 
-  <img 
-    src="https://streak-stats.demolab.com?user=mariomalak1&locale=en&mode=weekly&theme=dracula&hide_border=false&border_radius=5" 
-    alt="Contribution Streak" 
-    style="width: 48%;"
-  />
+### Backend
 
-   <img
-     src="https://github-readme-stats.vercel.app/api?username=mariomalak1&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" alt="stats graph"
-     style="width:48%;" 
-    />
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,typescript,express,nestjs,py,django,fastapi" />
+</p>
 
-</div>
+### Databases & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,docker,linux,aws,gcp" />
+</p>
+
+### Messaging
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rabbitmq," />
+</p>
+
+<p>
+  REST APIs • Socket.IO • OAuth 2.0 • BullMQ • Background Jobs
+</p>
+
+---
+
+## 🚀 What I Work With
+
+* 🏢 **Multi-tenant systems** with tenant isolation, RBAC and feature flags
+* ⚡ **Event-driven & background processing** using Redis and BullMQ
+* 🔌 **Third-party integrations** using REST APIs and OAuth 2.0
+* 💬 **Real-time communication** with Socket.IO
+* 💳 **Payment workflows** and asynchronous transaction updates
+* 🤖 **AI integrations** including RAG and CRM automation
+* 🐳 **Containerized applications** with Docker
+* 🔐 **Authentication & Authorization** with fine-grained access control
+
+---
+
+## 📌 Featured Projects
+
+### 🏢 ERP System
+
+ERP backend covering **sales, inventory, accounting, CRM, and automated maintenance workflows**.
+
+**Tech:** Node.js • NestJS • PostgreSQL • TypeORM
+
+### 🧠 ReMind — Alzheimer Care Platform
+
+A care platform connecting patients and caregivers through real-time communication, safe zones, SOS alerts, medication reminders, and AI-assisted features.
+
+**Tech:** Node.js • Express • MongoDB • Socket.IO • FCM
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://readme-stats-github.pages.dev/api?username=mariomalak1&theme=dark" width="65%" />
+</p>
+
+## 📈 GitHub Contributions
+<p align="center">
+  <img src="https://camo.githubusercontent.com/b57e3f1aca6721b8507037bd552ae379b7de07fd0eb0b7f9dce6eed7458d9e5d/68747470733a2f2f6769746875622d70726f66696c652d73756d6d6172792d63617264732e76657263656c2e6170702f6170692f63617264732f70726f66696c652d64657461696c733f757365726e616d653d6d6172696f6d616c616b31267468656d653d6769746875625f6461726b" width="70%" />
+</p>
 
 
-
-
+<p align="center">
+  <i>Always learning. Always building.</i>
+</p>
 
