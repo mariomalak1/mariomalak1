@@ -86,16 +86,17 @@ A care platform connecting patients and caregivers through real-time communicati
 
 ---
 
+## 📈 GitHub Contributions
+<p align="center">
+  <img src="https://camo.githubusercontent.com/b57e3f1aca6721b8507037bd552ae379b7de07fd0eb0b7f9dce6eed7458d9e5d/68747470733a2f2f6769746875622d70726f66696c652d73756d6d6172792d63617264732e76657263656c2e6170702f6170692f63617264732f70726f66696c652d64657461696c733f757365726e616d653d6d6172696f6d616c616b31267468656d653d6769746875625f6461726b" width="70%" />
+</p>
+
 ## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://readme-stats-github.pages.dev/api?username=mariomalak1&theme=dark" width="65%" />
 </p>
 
-## 📈 GitHub Contributions
-<p align="center">
-  <img src="https://camo.githubusercontent.com/b57e3f1aca6721b8507037bd552ae379b7de07fd0eb0b7f9dce6eed7458d9e5d/68747470733a2f2f6769746875622d70726f66696c652d73756d6d6172792d63617264732e76657263656c2e6170702f6170692f63617264732f70726f66696c652d64657461696c733f757365726e616d653d6d6172696f6d616c616b31267468656d653d6769746875625f6461726b" width="70%" />
-</p>
 
 
 <p align="center">
