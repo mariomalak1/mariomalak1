@@ -19,7 +19,7 @@ Software Engineer with professional experience in backend development, primarily
 
 I work on multi-tenant systems, REST APIs, authentication and authorization, real-time communication, background processing, payment workflows, and third-party integrations.
 
-Currently contributing to a multi-tenant clinic management platform while expanding my experience in frontend development and cloud computing.
+Currently contributing to a multi-tenant clinic management platform with CRM. while expanding my experience in frontend development and cloud computing.
 
 I'm interested in distributed systems, scalable architectures, and FinTech.
 
@@ -55,7 +55,7 @@ I'm interested in distributed systems, scalable architectures, and FinTech.
 
 ## Certifications
 
-**AWS Certified Cloud Practitioner** — Amazon Web Services, December 2026
+**AWS Certified Cloud Practitioner** - Amazon Web Services, December 2026
 
 ## GitHub Analytics
 
