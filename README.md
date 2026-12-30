@@ -3,7 +3,7 @@
 <p align="center"><b>Software Engineer | Backend &amp; Cloud</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mario-alabd-1a6467221/">
+  <a href="https://www.linkedin.com/in/mario-alabd/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:marioalabd611@gmail.com">
@@ -59,11 +59,16 @@ I'm interested in distributed systems, scalable architectures, and FinTech.
 
 ## GitHub Analytics
 
-<div align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=mariomalak1&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mariomalak1&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages" />
+<p align="center">
+  <img width="70%" src="https://github-stats-extended.vercel.app/api?username=mariomalak1&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Stats" />
+</p>
+
+<p align="center">
   <img width="70%" src="https://streak-stats.demolab.com/?user=mariomalak1&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=mariomalak1&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution Graph" />
-</div>
+</p>
 
 <p align="center"><i>Always learning. Always building.</i></p>
