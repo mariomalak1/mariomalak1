@@ -1,15 +1,9 @@
-<h1 align="center">Hi 👋, I'm Mario Malak Alabd</h1>
+<h1 align="center">Hi, I'm Mario Malak Alabd 👋</h1>
+
+<p align="center"><b>Software Engineer | Backend &amp; Cloud</b></p>
 
 <p align="center">
-  <b>Backend Engineer</b> • Node.js • TypeScript • NestJS
-</p>
-
-<p align="center">
-  Building scalable backend systems, APIs, integrations, and event-driven workflows.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mario-alabd-1a6467221/">
+  <a href="https://www.linkedin.com/in/mario-alabd/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:marioalabd611@gmail.com">
@@ -19,87 +13,62 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a Backend Engineer focused on building reliable and scalable backend systems with **Node.js, TypeScript, Express, and NestJS**.
+Software Engineer with professional experience in backend development, primarily using Node.js and TypeScript. I focus on building secure, scalable, and maintainable applications.
 
-I have experience working on **multi-tenant platforms, REST APIs, authentication & authorization, real-time systems, background jobs, payment integrations, and third-party APIs**.
+I work on multi-tenant systems, REST APIs, authentication and authorization, real-time communication, background processing, payment workflows, and third-party integrations.
 
-Currently working on a **multi-tenant clinic management platform**, building backend features around CRM, automation, communications, payments, and integrations.
+Currently contributing to a multi-tenant clinic management platform while expanding my experience in frontend development and cloud computing.
 
-I'm interested in **distributed systems, scalable architectures, and FinTech**.
+I'm interested in distributed systems, scalable architectures, and FinTech.
 
----
+## Technical Skills
 
-## 🛠️ Tech Stack
+### Programming Languages
+![Languages](https://skillicons.dev/icons?i=js,ts,py,cs,java)
 
 ### Backend
+![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi,dotnet)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,typescript,express,nestjs,py,django,fastapi" />
-</p>
+### Frontend
+![Frontend](https://skillicons.dev/icons?i=react,html,css)
 
-### Databases & Infrastructure
+### Databases & Messaging
+![Databases and messaging](https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,rabbitmq)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,docker,linux,aws,gcp" />
-</p>
+### Cloud & DevOps
+![Cloud and DevOps](https://skillicons.dev/icons?i=aws,gcp,docker,linux)
 
-### Messaging
+### Development Tools
+![Tools](https://skillicons.dev/icons?i=git,github,postman)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rabbitmq," />
-</p>
+## Engineering Focus
 
-<p>
-  REST APIs • Socket.IO • OAuth 2.0 • BullMQ • Background Jobs
-</p>
+- Multi-tenant architectures, permission-based RBAC, and MFA
+- Event-driven workflows and background processing with Redis and BullMQ
+- REST APIs, OAuth 2.0, and third-party integrations
+- Real-time communication with Socket.IO
+- Payment workflows and asynchronous transaction updates
+- AI integrations, RAG, and CRM automation
+- Containerized applications with Docker
 
----
+## Certifications
 
-## 🚀 What I Work With
+**AWS Certified Cloud Practitioner** — Amazon Web Services, December 2026
 
-* 🏢 **Multi-tenant systems** with tenant isolation, RBAC and feature flags
-* ⚡ **Event-driven & background processing** using Redis and BullMQ
-* 🔌 **Third-party integrations** using REST APIs and OAuth 2.0
-* 💬 **Real-time communication** with Socket.IO
-* 💳 **Payment workflows** and asynchronous transaction updates
-* 🤖 **AI integrations** including RAG and CRM automation
-* 🐳 **Containerized applications** with Docker
-* 🔐 **Authentication & Authorization** with fine-grained access control
-
----
-
-## 📌 Featured Projects
-
-### 🏢 ERP System
-
-ERP backend covering **sales, inventory, accounting, CRM, and automated maintenance workflows**.
-
-**Tech:** Node.js • NestJS • PostgreSQL • TypeORM
-
-### 🧠 ReMind — Alzheimer Care Platform
-
-A care platform connecting patients and caregivers through real-time communication, safe zones, SOS alerts, medication reminders, and AI-assisted features.
-
-**Tech:** Node.js • Express • MongoDB • Socket.IO • FCM
-
----
-
-## 📈 GitHub Contributions
-<p align="center">
-  <img src="https://camo.githubusercontent.com/b57e3f1aca6721b8507037bd552ae379b7de07fd0eb0b7f9dce6eed7458d9e5d/68747470733a2f2f6769746875622d70726f66696c652d73756d6d6172792d63617264732e76657263656c2e6170702f6170692f63617264732f70726f66696c652d64657461696c733f757365726e616d653d6d6172696f6d616c616b31267468656d653d6769746875625f6461726b" width="70%" />
-</p>
-
-## 📊 GitHub Stats
+## GitHub Analytics
 
 <p align="center">
-  <img src="https://readme-stats-github.pages.dev/api?username=mariomalak1&theme=dark" width="65%" />
+  <img width="70%" src="https://github-stats-extended.vercel.app/api?username=mariomalak1&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Stats" />
 </p>
-
-
 
 <p align="center">
-  <i>Always learning. Always building.</i>
+  <img width="70%" src="https://streak-stats.demolab.com/?user=mariomalak1&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=mariomalak1&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution Graph" />
+</p>
+
+<p align="center"><i>Always learning. Always building.</i></p>
